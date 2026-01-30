@@ -1,7 +1,7 @@
 {
-  "program": "blockchain.aleo",
+  "program": "risk_proof_v1.aleo",
   "version": "0.1.0",
-  "description": "",
+  "description": "AleoRisk: Privacy-first risk analytics for DeFi and TradFi.",
   "license": "MIT",
   "leo": "3.4.0",
   "dependencies": null,
